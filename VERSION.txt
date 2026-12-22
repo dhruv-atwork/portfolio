@@ -1,0 +1,3 @@
+pdfjs-dist 6.5.438 (npm), Apache-2.0, Mozilla Foundation.
+Files: build/pdf.min.mjs (main) and build/pdf.worker.min.mjs (worker). Both from the same release.
+Self-hosted to avoid runtime CDN dependency. Replaces 3.11.174, which npm audit flags as vulnerable (GHSA-wgrm-67xf-hhpq).
