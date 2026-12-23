@@ -17,7 +17,7 @@ const portfolioData = {
     ['Medium', '@dhruvkapoor.atwork', 'https://medium.com/@dhruvkapoor.atwork']
   ],
   about: [
-    'Focus: AI security, red and blue teaming, networking and data analysis. I’m Familiar with Owasp Top 10. I’m actively seeking opportunities to apply these professionally.',
+    'Focus: AI security, red teaming, networking and data analysis. I’m Familiar with Owasp Top 10. I’m actively seeking opportunities to apply these professionally.',
     'Security: penetration testing, web and network security, vulnerability assessment, enumeration.',
     'Tools: Kali Linux, Nmap, Burp Suite.',
     'Programming and data: Python, NumPy, Pandas, Matplotlib, Seaborne Fundamentals, MySQL and SQL fundamentals.',
