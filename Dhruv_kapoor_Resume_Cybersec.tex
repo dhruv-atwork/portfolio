@@ -1,0 +1,97 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.65in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{accent}{HTML}{1a1a1a}
+
+\pagestyle{empty}
+
+\titleformat{\section}{\large\bfseries\scshape\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{leftmargin=1.1em, itemsep=2pt, topsep=2pt, parsep=0pt}
+
+\newcommand{\resumeItem}[1]{\item #1}
+
+\newcommand{\resumeSubheading}[4]{%
+  \noindent\textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}\par
+}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=blue
+}
+
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+  {\Huge \textbf{Dhruv Kapoor}} \\[6pt]
+  \href{tel:9315278049}{+91 9315278049} \quad $\vert$ \quad
+  \href{mailto:dhruvkapoor.atwork@gmail.com}{Email} \quad $\vert$ \quad
+  \href{https://github.com/dhruv-atwork}{GitHub} \quad $\vert$ \quad
+  \href{https://linkedin.com/in/dhruv-atwork}{LinkedIn} \quad $\vert$ \quad
+  \href{https://dhruv-atwork.github.io/portfolio/}{Portfolio} \quad $\vert$ \quad
+  \href{https://medium.com/@dhruvkapoor.atwork}{Medium}
+\end{center}
+
+\vspace{2pt}
+
+% ---------- Introduction ----------
+\section*{Professional Statement}
+Cybersecurity student with hands on experience in offensive security, vulnerability assessment, and adversary simulation. Hands on with Burp Suite, Nmap, and Python automation. Seeking to leverage penetration testing expertise and generalist cybersecurity skills to identify and remediate enterprise vulnerabilities.
+% ---------- Technical Skills ----------
+\section*{Technical Skills}
+\begin{itemize}
+  \item \textbf{Cyber Security Essentials} - Conducted Nmap scans to map open ports and active hosts for Defense-in-Depth strategy, auditing processes (ps), and analyzing /var/log with grep to trace unauthorized authentication. Monitored network traffic with tcpdump to detect packet anomalies and mitigate MitM risks. Used Metasploit to attack a target machine in a controlled environment on unrealircd exploit with pre-built reverse shell module.
+  \item \textbf{Security Tools} - Nmap (network scanning \& enumeration), Burp Suite (traffic interception \& analysis - foundational), tcpdump (Log analysis -- foundational)
+  \item \textbf{Python Libraries} - Python (OS, subprocess, Tkinter, regex) for security tooling and algorithms for automation.
+  \item \textbf{Linux \& Networking} - Linux fundamentals and shell navigation; hands-on with FTP, SMB, SSH, Telnet protocols
+  \item \textbf{Owasp Top 10} - Foundational knowledge and working understanding of the OWASP Top 10.
+  \item \textbf{Work ethics} -- Methodical and detail-oriented, with a research-driven approach to problem solving
+\end{itemize}
+
+% ---------- Certifications ----------
+\section*{Certifications}
+\begin{itemize}
+  \item \textbf{Cisco - Introduction to Cybersecurity}
+  \item \textbf{Google Cybersecurity Professional Certificate}
+\end{itemize}
+
+% ---------- Projects ----------
+\section*{Projects}
+\begin{itemize}
+  \item \textbf{MacNinja} \href{https://dhruv-atwork.github.io/portfolio/\#projects}{[Link]} - Python network security tool that spoofs MAC addresses to demonstrate attacks and defenses.
+  \item \textbf{TryHackMe \& HackTheBox Write-ups} \href{https://dhruv-atwork.github.io/portfolio/\#projects}{[Link]} - Documented THM, HTB room walkthroughs covering pentesting methodology, and vulnerability exploitation.
+  %\item \textbf{HackTheBox Writeups} \href{https://dhruv-atwork.github.io/portfolio/\#projects}{[Link]} - Documented HTB room walkthroughs covering pentesting methodology, vulnerability exploitation, and offensive security.
+%  \item \textbf{Recon Toolkit} - Reconnaissance automation tool for penetration testing workflows; \textbf{currently in the planning phase.}
+\end{itemize}
+
+% ---------- Work Experience ----------
+\section*{Work Experience}
+\textbf{Forage Virtual Internships} \hfill \textit{August 2025}
+\begin{itemize}
+  \item \textbf{Commonwealth Bank of Australia} -- Intro to Cybersecurity
+  \item \textbf{Deloitte Australia} -- Cyber Security Analyst
+  \item \textbf{TCS} -- Cybersecurity Team
+\end{itemize}
+% ---------- Education ----------
+\section*{Education}
+\resumeSubheading
+  {GGSIP University - Vivekananda Institute of Professional Studies}{2025-2028}
+  {Bachelor of Computer Applications}{CGPA-9.3/10}
+\resumeSubheading
+  {CBSE X - BMVB ASMA GK2}{2023}
+  {Delhi CBSE 2023}{91\%}
+\resumeSubheading
+  {CBSE XII - BMVB ASMA GK2}{2025}
+  {Delhi CBSE 2025}{77.6\%}
+\end{document}
